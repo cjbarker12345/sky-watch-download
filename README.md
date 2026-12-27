@@ -1,6 +1,6 @@
 # Sky Watch
 
-A personal Android weather app with extra features for Iowa. Current version: 10.5. Needs Android 8 or newer. It does not work on iPhone.
+A personal Android weather app with extra features for Iowa. Current version: 10.5.1. Needs Android 8 or newer. It does not work on iPhone.
 
 ## [Download SkyWatch.apk](https://github.com/cjbarker12345/sky-watch-download/raw/main/SkyWatch.apk)
 
