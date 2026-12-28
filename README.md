@@ -1,6 +1,6 @@
 # Sky Watch
 
-A personal Android weather app with extra features for Iowa. Current version: 10.5.1. Needs Android 8 or newer. It does not work on iPhone.
+A personal Android weather app with extra features for Iowa. Current version: 10.6. Needs Android 8 or newer. It does not work on iPhone.
 
 ## [Download SkyWatch.apk](https://github.com/cjbarker12345/sky-watch-download/raw/main/SkyWatch.apk)
 
@@ -24,7 +24,7 @@ Version 9.1 and newer show **Update available** on the Today tab when there is a
 - Animated national or Des Moines radar on a clean street map, with warning outlines and storm reports
 - Snow totals reported nearby
 - Iowa highway cameras and road conditions
-- Weather alerts for your location and saved places
+- Weather alerts for the last place you opened the app and your saved places, with an alarm sound for the most urgent warnings
 - NOAA weather radio for Fort Dodge, Des Moines and Sioux City
 - Home screen widget and morning summary
 - Light and dark mode
